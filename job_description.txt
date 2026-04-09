@@ -1,0 +1,19 @@
+Mock Job Description: Junior Fullstack Developer
+Company: Umurava Tech Solutions
+Location: Kigali, Rwanda (Hybrid)
+Role Overview
+We are looking for a Junior Fullstack Developer to help build and scale our talent matching platform. You will work closely with senior engineers to develop responsive front-end components and robust back-end APIs.
+Technical Requirements (The "Must-Haves")
+Frontend: At least 1 year of experience with React.js and TypeScript.
+Backend: Proficiency in Node.js and building RESTful APIs.
+Database: Experience writing queries for PostgreSQL or similar relational databases.
+Tools: Version control using Git.
+Preferred Qualifications (The "Nice-to-Haves")
+Experience with AWS (Cloud services).
+Knowledge of Python for data processing tasks.
+A degree in Computer Science or a related technical field.
+Key Responsibilities
+Develop new user-facing features using React.
+Optimize application for maximum speed and scalability.
+Collaborate with the team to define API contracts and data schemas.
+

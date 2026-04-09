@@ -1,0 +1,35 @@
+[
+  {
+    "talent_id": "T-001",
+    "full_name": "Kezia Umutoni",
+    "email": "kezia@example.com",
+    "location": "Kigali, Rwanda",
+    "skills": ["Node.js", "React", "TypeScript", "PostgreSQL"],
+    "experience": [
+      {
+        "role": "Fullstack Developer",
+        "company": "TechHub",
+        "duration": "3 years",
+        "description": "Built scalable APIs and managed frontend state."
+      }
+    ],
+    "education": "BSc in Computer Science"
+  },
+  {
+    "talent_id": "T-002",
+    "full_name": "Jean-Paul Nshuti",
+    "email": "jp@example.com",
+    "location": "Nairobi, Kenya",
+    "skills": ["Python", "Flask", "AWS", "Machine Learning"],
+    "experience": [
+      {
+        "role": "Data Engineer",
+        "company": "DataFlow",
+        "duration": "1.5 years",
+        "description": "Optimized data pipelines for cloud storage."
+      }
+    ],
+    "education": "Software Engineering Diploma"
+  }
+]
+

@@ -1,0 +1,39 @@
+{
+  "shortlist": [
+    {
+      "name": "Kezia Umutoni",
+      "score": 95,
+      "reasoning": {
+        "strengths": [
+          "Has 3 years of fullstack experience.",
+          "Proficient in Node.js, React, TypeScript, and PostgreSQL.",
+          "Possesses a BSc in Computer Science.",
+          "Meets all the 'must-have' technical requirements."
+        ],
+        "gaps": [
+          "No explicit mention of Git, but assumed for a fullstack role.",
+          "No mention of AWS or Python which are 'nice-to-haves'."
+        ],
+        "relevance": "Highly relevant. Directly matches the core technical requirements for frontend and backend development with strong experience."
+      }
+    },
+    {
+      "name": "Jean-Paul Nshuti",
+      "score": 30,
+      "reasoning": {
+        "strengths": [
+          "Has 1.5 years of experience.",
+          "Experience with Python and AWS (nice-to-haves).",
+          "Experience with cloud services (AWS)."
+        ],
+        "gaps": [
+          "No experience with React, Node.js, or TypeScript (core 'must-haves').",
+          "Backend experience is with Python/Flask, not Node.js.",
+          "No database experience mentioned.",
+          "Location is not in Kigali."
+        ],
+        "relevance": "Low relevance. Skills and experience are in data engineering and Python, not the core fullstack technologies required for this role."
+      }
+    }
+  ]
+}
